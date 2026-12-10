@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-12-04",
   "sourceNote": "Verbatim FRED observations (fredgraph.csv, no API key). Deltas are computed from two verbatim observations.",
   "series": {
     "MORTGAGE30US": {
@@ -7,22 +7,18 @@
       "label": "30-year fixed mortgage rate",
       "source": "Freddie Mac Primary Mortgage Market Survey (PMMS), via FRED",
       "latest": {
-        "date": "2026-11-25",
+        "date": "2026-12-03",
         "value": 7.21
       },
       "previous": {
-        "date": "2026-11-19",
-        "value": 7.28
+        "date": "2026-11-25",
+        "value": 7.21
       },
       "yearAgo": {
-        "date": "2025-11-20",
-        "value": 6.26
+        "date": "2025-11-26",
+        "value": 6.23
       },
       "history": [
-        {
-          "date": "2026-09-10",
-          "value": 6.76
-        },
         {
           "date": "2026-09-17",
           "value": 6.95
@@ -66,6 +62,10 @@
         {
           "date": "2026-11-25",
           "value": 7.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7.21
         }
       ]
     },
@@ -74,22 +74,18 @@
       "label": "15-year fixed mortgage rate",
       "source": "Freddie Mac Primary Mortgage Market Survey (PMMS), via FRED",
       "latest": {
+        "date": "2026-12-03",
+        "value": 6.5
+      },
+      "previous": {
         "date": "2026-11-25",
         "value": 6.54
       },
-      "previous": {
-        "date": "2026-11-19",
-        "value": 6.66
-      },
       "yearAgo": {
-        "date": "2025-11-20",
-        "value": 5.54
+        "date": "2025-11-26",
+        "value": 5.51
       },
       "history": [
-        {
-          "date": "2026-09-10",
-          "value": 6.09
-        },
         {
           "date": "2026-09-17",
           "value": 6.26
@@ -133,6 +129,10 @@
         {
           "date": "2026-11-25",
           "value": 6.54
+        },
+        {
+          "date": "2026-12-03",
+          "value": 6.5
         }
       ]
     },
@@ -141,42 +141,18 @@
       "label": "10-year Treasury yield",
       "source": "U.S. Department of the Treasury, via FRED",
       "latest": {
-        "date": "2026-11-24",
-        "value": 4.91
+        "date": "2026-12-03",
+        "value": 5.08
       },
       "previous": {
-        "date": "2026-11-23",
-        "value": 4.92
+        "date": "2026-12-02",
+        "value": 5.07
       },
       "yearAgo": {
-        "date": "2025-11-24",
-        "value": 4.04
+        "date": "2025-12-03",
+        "value": 4.06
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "value": 4.86
-        },
-        {
-          "date": "2026-11-09",
-          "value": 4.88
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.98
-        },
-        {
-          "date": "2026-11-12",
-          "value": 5.1
-        },
-        {
-          "date": "2026-11-13",
-          "value": 5.15
-        },
-        {
-          "date": "2026-11-16",
-          "value": 5.12
-        },
         {
           "date": "2026-11-17",
           "value": 5.1
@@ -200,6 +176,30 @@
         {
           "date": "2026-11-24",
           "value": 4.91
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
         }
       ]
     },
@@ -208,42 +208,18 @@
       "label": "2-year Treasury yield",
       "source": "U.S. Department of the Treasury, via FRED",
       "latest": {
-        "date": "2026-11-24",
-        "value": 4.63
+        "date": "2026-12-03",
+        "value": 4.86
       },
       "previous": {
-        "date": "2026-11-23",
-        "value": 4.63
+        "date": "2026-12-02",
+        "value": 4.86
       },
       "yearAgo": {
-        "date": "2025-11-24",
-        "value": 3.46
+        "date": "2025-12-03",
+        "value": 3.49
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "value": 4.51
-        },
-        {
-          "date": "2026-11-09",
-          "value": 4.56
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.73
-        },
-        {
-          "date": "2026-11-12",
-          "value": 4.86
-        },
-        {
-          "date": "2026-11-13",
-          "value": 4.88
-        },
-        {
-          "date": "2026-11-16",
-          "value": 4.83
-        },
         {
           "date": "2026-11-17",
           "value": 4.8
@@ -267,6 +243,30 @@
         {
           "date": "2026-11-24",
           "value": 4.63
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.69
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.86
         }
       ]
     },
@@ -275,42 +275,18 @@
       "label": "1-year Treasury yield",
       "source": "U.S. Department of the Treasury, via FRED",
       "latest": {
-        "date": "2026-11-24",
-        "value": 4.59
+        "date": "2026-12-03",
+        "value": 4.71
       },
       "previous": {
-        "date": "2026-11-23",
-        "value": 4.57
+        "date": "2026-12-02",
+        "value": 4.72
       },
       "yearAgo": {
-        "date": "2025-11-24",
-        "value": 3.61
+        "date": "2025-12-03",
+        "value": 3.57
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "value": 4.33
-        },
-        {
-          "date": "2026-11-09",
-          "value": 4.38
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.56
-        },
-        {
-          "date": "2026-11-12",
-          "value": 4.65
-        },
-        {
-          "date": "2026-11-13",
-          "value": 4.65
-        },
-        {
-          "date": "2026-11-16",
-          "value": 4.62
-        },
         {
           "date": "2026-11-17",
           "value": 4.6
@@ -334,6 +310,30 @@
         {
           "date": "2026-11-24",
           "value": 4.59
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.56
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.64
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.69
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.72
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.71
         }
       ]
     },
@@ -342,38 +342,18 @@
       "label": "Secured Overnight Financing Rate",
       "source": "Federal Reserve Bank of New York, via FRED",
       "latest": {
-        "date": "2026-11-25",
-        "value": 3.95
+        "date": "2026-12-03",
+        "value": 3.93
       },
       "previous": {
-        "date": "2026-11-24",
-        "value": 3.94
+        "date": "2026-12-02",
+        "value": 3.99
       },
       "yearAgo": {
-        "date": "2025-11-25",
-        "value": 4.01
+        "date": "2025-12-03",
+        "value": 3.95
       },
       "history": [
-        {
-          "date": "2026-11-09",
-          "value": 3.88
-        },
-        {
-          "date": "2026-11-10",
-          "value": 3.89
-        },
-        {
-          "date": "2026-11-12",
-          "value": 3.9
-        },
-        {
-          "date": "2026-11-13",
-          "value": 3.9
-        },
-        {
-          "date": "2026-11-16",
-          "value": 3.93
-        },
         {
           "date": "2026-11-17",
           "value": 3.92
@@ -401,6 +381,26 @@
         {
           "date": "2026-11-25",
           "value": 3.95
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.98
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.03
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.02
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.99
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.93
         }
       ]
     },
@@ -409,22 +409,18 @@
       "label": "Effective federal funds rate",
       "source": "Federal Reserve, via FRED (monthly)",
       "latest": {
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "value": 3.88
       },
       "previous": {
-        "date": "2026-09-01",
-        "value": 3.75
+        "date": "2026-10-01",
+        "value": 3.88
       },
       "yearAgo": {
-        "date": "2025-10-01",
-        "value": 4.09
+        "date": "2025-11-01",
+        "value": 3.88
       },
       "history": [
-        {
-          "date": "2025-11-01",
-          "value": 3.88
-        },
         {
           "date": "2025-12-01",
           "value": 3.72
@@ -468,6 +464,10 @@
         {
           "date": "2026-10-01",
           "value": 3.88
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.88
         }
       ]
     },
@@ -476,50 +476,18 @@
       "label": "Bank prime loan rate",
       "source": "Federal Reserve H.15, via FRED",
       "latest": {
-        "date": "2026-11-23",
+        "date": "2026-12-03",
         "value": 7
       },
       "previous": {
-        "date": "2026-11-20",
+        "date": "2026-12-02",
         "value": 7
       },
       "yearAgo": {
-        "date": "2025-11-21",
+        "date": "2025-12-03",
         "value": 7
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "value": 7
-        },
-        {
-          "date": "2026-11-09",
-          "value": 7
-        },
-        {
-          "date": "2026-11-10",
-          "value": 7
-        },
-        {
-          "date": "2026-11-11",
-          "value": 7
-        },
-        {
-          "date": "2026-11-12",
-          "value": 7
-        },
-        {
-          "date": "2026-11-13",
-          "value": 7
-        },
-        {
-          "date": "2026-11-16",
-          "value": 7
-        },
-        {
-          "date": "2026-11-17",
-          "value": 7
-        },
         {
           "date": "2026-11-18",
           "value": 7
@@ -534,6 +502,38 @@
         },
         {
           "date": "2026-11-23",
+          "value": 7
+        },
+        {
+          "date": "2026-11-24",
+          "value": 7
+        },
+        {
+          "date": "2026-11-25",
+          "value": 7
+        },
+        {
+          "date": "2026-11-26",
+          "value": 7
+        },
+        {
+          "date": "2026-11-27",
+          "value": 7
+        },
+        {
+          "date": "2026-11-30",
+          "value": 7
+        },
+        {
+          "date": "2026-12-01",
+          "value": 7
+        },
+        {
+          "date": "2026-12-02",
+          "value": 7
+        },
+        {
+          "date": "2026-12-03",
           "value": 7
         }
       ]
