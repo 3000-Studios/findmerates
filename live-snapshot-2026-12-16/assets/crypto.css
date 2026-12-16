@@ -1,0 +1,94 @@
+/* FindMeRates — Live Crypto Monitor (fam-crypto)
+   Dark live-terminal theme. Loaded only on crypto pages, after style.css. */
+body.fam-crypto{--ink:#dbe7f3;--muted:#8498ad;--line:#1c2b3a;--card:#0b1520;--accent:#22c55e;--accent2:#f59e0b;--bg:#060b12;background:#060b12;color:var(--ink)}
+body.fam-crypto .bg-art{background:
+ radial-gradient(60rem 26rem at 85% -10%,rgba(34,197,94,.10),transparent 60%),
+ radial-gradient(44rem 22rem at -10% 25%,rgba(59,130,246,.10),transparent 60%),
+ linear-gradient(180deg,#05090f,#081018 45%,#060b12)}
+body.fam-crypto .bg-art::after{background-image:linear-gradient(rgba(56,189,248,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.05) 1px,transparent 1px);background-size:36px 36px;background-repeat:repeat;background-position:0 0}
+body.fam-crypto .site-header{border-bottom:1px solid var(--line)}
+body.fam-crypto .brand{color:#e8f2fb}
+body.fam-crypto .brand strong{color:var(--accent)}
+body.fam-crypto .main-nav a{color:var(--muted)}
+body.fam-crypto .main-nav a:hover,body.fam-crypto .main-nav a.nav-on{color:#e8f2fb}
+body.fam-crypto h1,body.fam-crypto h2,body.fam-crypto h3{color:#eef6fd}
+body.fam-crypto a{color:#38bdf8}
+body.fam-crypto .site-footer{border-top:1px solid var(--line);color:var(--muted)}
+body.fam-crypto .site-footer a{color:#a9bfd4}
+body.fam-crypto .foot-brand{color:#e8f2fb}
+body.fam-crypto .foot-brand strong{color:var(--accent)}
+
+/* ticker tape */
+.tape{overflow:hidden;border-bottom:1px solid var(--line);background:rgba(4,10,16,.85);white-space:nowrap}
+.tape-track{display:inline-block;padding:.45rem 0;animation:tape 90s linear infinite;will-change:transform}
+.tape:hover .tape-track{animation-play-state:paused}
+@keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape-track{animation:none}}
+.tape-item{display:inline-block;margin:0 1.1rem;font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem;color:#a9bfd4}
+.tape-item b{color:#e8f2fb;font-weight:600}
+
+/* status bar */
+.statusbar{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;border:1px solid var(--line);background:rgba(9,18,28,.9);border-radius:.6rem;padding:.6rem .9rem;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--muted)}
+.dot{width:.55rem;height:.55rem;border-radius:50%;background:#64748b;display:inline-block;margin-right:.4rem;vertical-align:baseline}
+.dot.live{background:#22c55e;box-shadow:0 0 8px rgba(34,197,94,.9);animation:pulse 2s infinite}
+.dot.stale{background:#f59e0b;box-shadow:0 0 8px rgba(245,158,11,.8)}
+.dot.down{background:#ef4444;box-shadow:0 0 8px rgba(239,68,68,.8)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.dot.live{animation:none}}
+.statusbar .st-live{color:#4ade80;font-weight:600}
+.statusbar .st-stale{color:#fbbf24;font-weight:600}
+.statusbar .st-down{color:#f87171;font-weight:600}
+
+.disc{border:1px solid rgba(245,158,11,.35);background:rgba(245,158,11,.07);color:#d8c391;border-radius:.6rem;padding:.55rem .9rem;font-size:.85rem}
+.disc b{color:#fbbf24}
+
+/* boards */
+.board{background:rgba(9,18,28,.92);border:1px solid var(--line);border-radius:.8rem;padding:1rem 1.1rem;margin:0 0 1.4rem}
+.board h2{margin:.1rem 0 .2rem;font-size:1.25rem}
+.board .sub{color:var(--muted);font-size:.85rem;margin:0 0 .8rem}
+.board .upd{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.72rem;color:var(--muted)}
+.board-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+@media (max-width:900px){.board-grid{grid-template-columns:1fr}}
+table.mkt{width:100%;border-collapse:collapse;font-size:.92rem}
+table.mkt th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:right;padding:.45rem .5rem;border-bottom:1px solid var(--line);white-space:nowrap}
+table.mkt th.l,table.mkt td.l{text-align:left}
+table.mkt td{padding:.5rem;border-bottom:1px solid rgba(28,43,58,.6);text-align:right;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.86rem;color:#c9d9e8;white-space:nowrap}
+table.mkt tr:last-child td{border-bottom:none}
+table.mkt td.coin{font-family:Inter,system-ui,sans-serif;white-space:normal}
+.coin-cell{display:flex;align-items:center;gap:.55rem}
+.coin-cell img{width:22px;height:22px;border-radius:50%;flex:none}
+.coin-name{font-weight:600;color:#eef6fd}
+.coin-sym{color:var(--muted);font-size:.75rem;text-transform:uppercase;margin-left:.35rem}
+.rank{color:var(--muted);font-size:.78rem;margin-right:.15rem}
+.up{color:#4ade80}.down{color:#f87171}
+td.flash-up{animation:fup .8s}
+td.flash-down{animation:fdn .8s}
+@keyframes fup{from{background:rgba(34,197,94,.25)}to{background:transparent}}
+@keyframes fdn{from{background:rgba(239,68,68,.25)}to{background:transparent}}
+.stale-data td{opacity:.55}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.feed-down{border:1px dashed rgba(239,68,68,.5);color:#f3b4b4;border-radius:.6rem;padding:1rem;font-size:.92rem;background:rgba(239,68,68,.05)}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.7rem}
+.pick{border:1px solid var(--line);border-radius:.6rem;padding:.65rem .75rem;background:rgba(13,25,38,.7)}
+.pick .coin-name{font-size:.95rem}
+.pick .p-price{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:1.02rem;color:#eef6fd;margin:.25rem 0 .1rem}
+.pick .p-meta{font-size:.74rem;color:var(--muted);font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+
+/* AI tools */
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1rem}
+.tool-card{border:1px solid var(--line);border-radius:.8rem;padding:1rem 1.1rem;background:rgba(9,18,28,.92)}
+.tool-card h3{margin:.15rem 0 .35rem;font-size:1.05rem}
+.tool-card p{color:#a9bfd4;font-size:.9rem;margin:0 0 .6rem}
+.tool-tag{display:inline-block;font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;color:#7dd3fc;border:1px solid rgba(56,189,248,.4);border-radius:2rem;padding:.12rem .55rem;margin-bottom:.5rem}
+.tool-link{font-size:.85rem;font-weight:600}
+
+/* rates strip on homepage */
+.rate-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.rate-strip .rs{border:1px solid var(--line);border-radius:.8rem;padding:.9rem 1rem;background:rgba(9,18,28,.92)}
+.rate-strip .rs .v{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:1.5rem;color:#eef6fd}
+.rate-strip .rs .k{font-size:.82rem;color:var(--muted)}
+.rate-strip .rs .d{font-size:.74rem;color:var(--muted)}
+.hero-crypto{padding:2.2rem 0 .6rem}
+.hero-crypto h1{font-size:2.1rem;margin:.2rem 0 .5rem}
+.hero-crypto .lede{color:#a9bfd4;max-width:46rem}
+.kicker-c{color:#4ade80;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em}

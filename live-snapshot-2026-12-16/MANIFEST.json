@@ -1,0 +1,222 @@
+{
+  "captured": "2026-12-16",
+  "source": "https://findmerates.com",
+  "files": [
+    {
+      "url": "/",
+      "status": 200,
+      "bytes": 24988,
+      "sha256": "2f45065080a1595f510fbd1b5496b255c26888cd51a4864a306355db51d73513"
+    },
+    {
+      "url": "/crypto/ai-tools/",
+      "status": 200,
+      "bytes": 24307,
+      "sha256": "4117a2d29077815290c1616ccedfb06d92a1a2ed797292ef7b846dfcf79d6117"
+    },
+    {
+      "url": "/rates/",
+      "status": 200,
+      "bytes": 17163,
+      "sha256": "0203c28cf3bab87cf94f012cebec094c43aee0da9112e78cd244c73771e697fe"
+    },
+    {
+      "url": "/rates/mortgage/",
+      "status": 200,
+      "bytes": 17614,
+      "sha256": "4cf7b906e8a54314ab6fa973edfe8c4f7251d888a5feb442c08c3a0f29bd6aef"
+    },
+    {
+      "url": "/rates/treasury/",
+      "status": 200,
+      "bytes": 17001,
+      "sha256": "34417348a5598f1a2fa0337bf51ff2f9421a6a646a01494af85a879c0f0b8f9f"
+    },
+    {
+      "url": "/rates/money-rates/",
+      "status": 200,
+      "bytes": 15712,
+      "sha256": "ab3d814e4557537478cd9e1aac026920a79695f92a0f03b6cafb6a3ec63f1a96"
+    },
+    {
+      "url": "/calculators/",
+      "status": 200,
+      "bytes": 16362,
+      "sha256": "1fa0924f0afa98440d006c8e4e2749e466f9bfc82ba6cab8ea586facee8f0c06"
+    },
+    {
+      "url": "/calculators/mortgage/",
+      "status": 200,
+      "bytes": 15907,
+      "sha256": "11962c3a84f8c270b992e44c4cb86fcb3a4708553b81a975be4aa436efbd9a64"
+    },
+    {
+      "url": "/calculators/refinance/",
+      "status": 200,
+      "bytes": 15994,
+      "sha256": "2869a95bd8f0e6bf4a015b34cf22b3ad77ef3bac521779ee7b311137e2e195fd"
+    },
+    {
+      "url": "/calculators/savings/",
+      "status": 200,
+      "bytes": 15919,
+      "sha256": "5151d73001b16e6773825eebb18953db991c455fba237c652539b70e761a687c"
+    },
+    {
+      "url": "/calculators/affordability/",
+      "status": 200,
+      "bytes": 15988,
+      "sha256": "295e357ca1895e09c5f0010990b4f0ec15db71c686aa4fd8b0f5d487cedb5793"
+    },
+    {
+      "url": "/calculators/debt-payoff/",
+      "status": 200,
+      "bytes": 15789,
+      "sha256": "63172b723598cee541cb6d9dc3cd8a8db905c32a246afb1a0f89b67a0a91f93a"
+    },
+    {
+      "url": "/guides/",
+      "status": 200,
+      "bytes": 16168,
+      "sha256": "469d3a2a2ca633a5f56816a69d4f462e77774ae8cd40ef814983aa2bd06ca73d"
+    },
+    {
+      "url": "/guides/how-mortgage-rates-are-set/",
+      "status": 200,
+      "bytes": 17692,
+      "sha256": "e54e8e414677e7a3a0d576ee65557b529f0af7b9d36a3064de98e49088ac8dbc"
+    },
+    {
+      "url": "/guides/apy-vs-apr/",
+      "status": 200,
+      "bytes": 16898,
+      "sha256": "8e94041f287442d592f87a400d107ab9e5f94908dfba3faafd22ea10923b0761"
+    },
+    {
+      "url": "/guides/cd-ladder-basics/",
+      "status": 200,
+      "bytes": 17047,
+      "sha256": "b57b6c74bba30d44925661add141f2618d1a8bf5d5e20933121cd7093145d6e8"
+    },
+    {
+      "url": "/guides/refinance-break-even/",
+      "status": 200,
+      "bytes": 16909,
+      "sha256": "fc62c28fe23d1856236e0d791e95994df6038e97bfee1b690da12b1c297cad75"
+    },
+    {
+      "url": "/brief/",
+      "status": 200,
+      "bytes": 16996,
+      "sha256": "c9d1e927161846a33f544c8fac36c081182b4a2c6b7b5b78ee610643438d689d"
+    },
+    {
+      "url": "/about/",
+      "status": 200,
+      "bytes": 15230,
+      "sha256": "fcbae7e0441003b82ea67f6173f338a4004d675a2447cd6aec5d4fc836b351c0"
+    },
+    {
+      "url": "/contact/",
+      "status": 200,
+      "bytes": 14727,
+      "sha256": "977719d2ec97b4117432aafa5ce09af464085c2ed02b0ee19b2f94457e8eeebe"
+    },
+    {
+      "url": "/methodology/",
+      "status": 200,
+      "bytes": 16024,
+      "sha256": "ee4b3fd1299734a032189e7bc4be22505a99b76d73b0f58b05d689bc749bd62d"
+    },
+    {
+      "url": "/editorial-policy/",
+      "status": 200,
+      "bytes": 15300,
+      "sha256": "9af76577c86b540db35f2911625135cade7da99500335613fe23210e1dc1ab17"
+    },
+    {
+      "url": "/how-we-make-money/",
+      "status": 200,
+      "bytes": 14739,
+      "sha256": "69ad281063de6eeb89fa984bfbf2f630a3b036f365c69b9029f9137c7526a3ff"
+    },
+    {
+      "url": "/affiliate-disclosure/",
+      "status": 200,
+      "bytes": 14912,
+      "sha256": "b8fa70fd13f67a3eba9fb0cdffd8e0eb7305286d824d8411c8156fd08167c7b6"
+    },
+    {
+      "url": "/privacy/",
+      "status": 200,
+      "bytes": 16447,
+      "sha256": "02120843040daabef77679645184a8c3c738a9f80a23904a38be483f609ede6d"
+    },
+    {
+      "url": "/terms/",
+      "status": 200,
+      "bytes": 15469,
+      "sha256": "a0223b47d1b81fc84bd3649e313cda019177c82418fe16633b39123162e4d167"
+    },
+    {
+      "url": "/disclaimer/",
+      "status": 200,
+      "bytes": 15096,
+      "sha256": "207ba307e98395b27615b38c8bfb177e4d26307e3d448991ac7fd4f3682ad5d3"
+    },
+    {
+      "url": "/cookies/",
+      "status": 200,
+      "bytes": 14981,
+      "sha256": "b173d0786c3656e4710c06e55120b0832cb52bde441a2a1992031e5d0e277104"
+    },
+    {
+      "url": "/robots.txt",
+      "status": 200,
+      "bytes": 69,
+      "sha256": "55c817dfef523a599f9ca7708b22acbf40e6be95cce5020f99b496951a72a72b"
+    },
+    {
+      "url": "/ads.txt",
+      "status": 200,
+      "bytes": 58,
+      "sha256": "3bfca0443351aa00b58d1b7a243da3c91f6fccaa12d6bb1ce0aa78dc8c9c8425"
+    },
+    {
+      "url": "/sitemap.xml",
+      "status": 200,
+      "bytes": 3544,
+      "sha256": "321afbf87dd485cc22b40c6921b650cccee8cd81b0a446ed31d31ceff2d29e0a"
+    },
+    {
+      "url": "/assets/calc.js",
+      "status": 200,
+      "bytes": 4930,
+      "sha256": "add090042672e6ba5991150f0c32789d902a8079e16f8b3c4710c0494018b474"
+    },
+    {
+      "url": "/assets/crypto.css",
+      "status": 200,
+      "bytes": 6851,
+      "sha256": "8d3c4e7e25a2db0cf84f366ed14224bf09d95dab97ba2eef2d0048d528eae5cf"
+    },
+    {
+      "url": "/assets/crypto.js",
+      "status": 200,
+      "bytes": 13031,
+      "sha256": "dd1b8dc088dfcd688e9010e53206d43475af0fce65e499349745804978795505"
+    },
+    {
+      "url": "/assets/style.css",
+      "status": 200,
+      "bytes": 7530,
+      "sha256": "a680e675a5b80adc82a0b5380116e5aa792d323f4b461e6e7d625a65b81f01e4"
+    },
+    {
+      "url": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "status": 200,
+      "bytes": 1239,
+      "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8"
+    }
+  ]
+}
