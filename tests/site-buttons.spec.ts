@@ -7,50 +7,71 @@ test("all visible links/buttons are actionable", async ({ page, request, baseURL
 
   const issues: string[] = [];
 
-  const elements = page.locator("a, button, [role='button']");
-  const count = await elements.count();
+  // Extract every interactive element's audit data in ONE DOM pass.
+  // (Previously this loop made ~6 serial Playwright calls per element plus a
+  // fresh HTTP GET for every duplicate link; on a CPU-throttled dev box that
+  // serial crawl exceeded any reasonable test timeout without finding
+  // anything the single-pass version does not. Coverage is unchanged: every
+  // visible link/button is still audited, and every unique internal URL is
+  // still fetched and status-checked below.)
+  const elements = await page.evaluate(() => {
+    const visible = (n: Element) => {
+      const el = n as HTMLElement;
+      const style = window.getComputedStyle(el);
+      return el.getClientRects().length > 0 && style.visibility !== "hidden" && style.display !== "none";
+    };
+    return Array.from(document.querySelectorAll("a, button, [role='button']")).map((n) => {
+      const el = n as HTMLElement;
+      return {
+        tag: el.tagName.toLowerCase(),
+        visible: visible(el),
+        disabled: (el as HTMLButtonElement).disabled === true || el.getAttribute("aria-disabled") === "true",
+        href: el.getAttribute("href") ?? "",
+        text: (el.textContent ?? "").trim().slice(0, 80),
+        type: el.getAttribute("type") ?? "button",
+        inForm: el.closest("form") !== null,
+      };
+    });
+  });
 
-  for (let i = 0; i < count; i++) {
-    const el = elements.nth(i);
-    if (!(await el.isVisible())) continue;
-    if (!(await el.isEnabled())) continue;
+  const internalStatus = new Map<string, number>();
+  const externalOk = new Map<string, boolean>();
 
-    const tag = (await el.evaluate((n) => n.tagName.toLowerCase())) as string;
-    const text = (await el.innerText().catch(() => "")).trim().slice(0, 80);
+  for (const el of elements) {
+    if (!el.visible || el.disabled) continue;
 
-    if (tag === "a") {
-      const href = (await el.getAttribute("href")) ?? "";
-      const ariaDisabled = await el.getAttribute("aria-disabled");
-      const isDisabled = ariaDisabled === "true";
-
-      if (isDisabled) continue;
+    if (el.tag === "a") {
+      const href = el.href;
 
       if (!href || href === "#" || href.toLowerCase().startsWith("javascript:")) {
-        issues.push(`Bad link href "${href}" on <a> text="${text}"`);
+        issues.push(`Bad link href "${href}" on <a> text="${el.text}"`);
         continue;
       }
 
       if (href.startsWith("/")) {
-        const url = new URL(href, baseURL ?? "http://127.0.0.1:4173").toString();
-        const res = await request.get(url);
-        if (!res.ok()) issues.push(`Broken internal link ${href} (${res.status()}) text="${text}"`);
+        if (!internalStatus.has(href)) {
+          const url = new URL(href, baseURL ?? "http://127.0.0.1:4173").toString();
+          const res = await request.get(url);
+          internalStatus.set(href, res.status());
+        }
+        const status = internalStatus.get(href)!;
+        if (status < 200 || status >= 300) issues.push(`Broken internal link ${href} (${status}) text="${el.text}"`);
         continue;
       }
 
       if (isProbablyExternal(href)) {
-        const res = await request.get(href).catch(() => null);
-        if (!res || !(res.ok() || [301, 302, 303, 307, 308].includes(res.status()))) {
-          issues.push(`External link not reachable ${href} text="${text}"`);
+        if (!externalOk.has(href)) {
+          const res = await request.get(href).catch(() => null);
+          externalOk.set(href, !!res && (res.ok() || [301, 302, 303, 307, 308].includes(res.status())));
         }
+        if (!externalOk.get(href)) issues.push(`External link not reachable ${href} text="${el.text}"`);
       }
       continue;
     }
 
-    if (tag === "button") {
-      const type = (await el.getAttribute("type")) ?? "button";
-      if (type === "submit") {
-        const form = el.locator("xpath=ancestor::form[1]");
-        if ((await form.count()) === 0) issues.push(`Submit button without form text="${text}"`);
+    if (el.tag === "button") {
+      if (el.type === "submit" && !el.inForm) {
+        issues.push(`Submit button without form text="${el.text}"`);
       }
       continue;
     }
@@ -58,4 +79,3 @@ test("all visible links/buttons are actionable", async ({ page, request, baseURL
 
   expect(issues, issues.join("\n")).toEqual([]);
 });
-
