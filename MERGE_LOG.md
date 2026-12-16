@@ -34,3 +34,26 @@ No force-push, no history rewrite.
   of the integrated main; `git cherry` shows no unique commits for either.
 - `fleet-seo-features-2026-10-13` retains unique commits and an unrelated
   history — NOT deleted, reported for a Boss decision.
+
+## Final state (2026-12-16)
+
+- main fast-forwarded to the integrated history and pushed:
+  local main == origin/main == cea18d37 (at push time; this addendum is the next commit).
+- Remote branch `fix/lint-playwright-deps-2026-12-03` deleted after proof:
+  its tip is an ancestor of main and `git cherry` shows zero unique commits.
+  Its tip remains recoverable via tag
+  `backup/pre-consolidation-2026-12-16/origin-fix-lint-playwright-deps-2026-12-03`
+  and the Phase 0 bundle outside the repo.
+- Remote branch `fleet-seo-features-2026-10-13` KEPT (unique commits,
+  unrelated history — Boss decision pending).
+- Verification on the integrated tree: build exit 0 (dist produced);
+  lint (tsc) exit 2 — 6 errors in AdSenseSlot/ErrorBoundary/CategoryCityPage/
+  CategoryPage/Rates, all pre-existing on origin/main (none in merged files);
+  Playwright test exit 1 — identical 4 failures on a pristine origin/main
+  baseline, all caused by the Playwright chromium binary not being installed
+  on this machine (environmental, not a merge regression).
+- Plain `npm ci` fails ERESOLVE on a pre-existing peer conflict
+  (wrangler@4.166.0 wants @cloudflare/workers-types ^5; project pins ^4) —
+  installed with --legacy-peer-deps for verification only; no repo files changed.
+- No site deploy performed: the merge changed no site content
+  (AGENTS.md, one test file, this log), and no deploy was in scope.
