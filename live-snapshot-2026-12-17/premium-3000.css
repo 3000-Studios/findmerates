@@ -1,0 +1,100 @@
+/* 3000-PREMIUM-LANE-C-2026-12-17 — 3000 Studios premium cyberpunk overlay.
+   Additive only: liquid glass, aurora, light trails, neon hovers, hero motion.
+   Palette: #008CFF #00F5FF #9D4DFF #FF2DAA on #080B16. */
+:root{
+  --p3k-blue:#008CFF;--p3k-cyan:#00F5FF;--p3k-violet:#9D4DFF;--p3k-magenta:#FF2DAA;
+  --p3k-bg:#080B16;--p3k-glass:rgba(16,23,40,.55);--p3k-line:rgba(0,245,255,.22);
+  --p3k-grad:linear-gradient(92deg,#008CFF,#00F5FF 32%,#9D4DFF 68%,#FF2DAA);
+}
+html{scroll-behavior:smooth}
+body{background-color:var(--p3k-bg)!important;
+  background-image:
+    radial-gradient(1100px 620px at 12% -8%,rgba(0,140,255,.20),transparent 60%),
+    radial-gradient(950px 560px at 88% -4%,rgba(157,77,255,.20),transparent 60%),
+    radial-gradient(800px 520px at 55% 112%,rgba(255,45,170,.13),transparent 62%),
+    linear-gradient(180deg,#080B16,#0a0f22 46%,#080B16)!important;
+  background-attachment:fixed!important}
+body::before{content:"";position:fixed;inset:-22%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(560px 340px at 22% 26%,rgba(0,245,255,.13),transparent 65%),
+    radial-gradient(640px 380px at 78% 68%,rgba(157,77,255,.15),transparent 65%),
+    radial-gradient(460px 300px at 62% 18%,rgba(255,45,170,.10),transparent 65%);
+  filter:blur(28px);animation:p3k-aurora 22s ease-in-out infinite alternate}
+@keyframes p3k-aurora{from{transform:translate3d(-2.5%,-1.5%,0) scale(1)}to{transform:translate3d(2.5%,2%,0) scale(1.09)}}
+#p3k-trails{position:fixed;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;opacity:.75}
+::selection{background:rgba(0,245,255,.35);color:#fff}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#080B16}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#008CFF,#9D4DFF,#FF2DAA);border-radius:8px;border:2px solid #080B16}
+:focus-visible{outline:2px solid var(--p3k-cyan);outline-offset:2px;border-radius:6px}
+
+/* Hero type: animated gradient + glow */
+h1{background:linear-gradient(92deg,#fff 8%,#00F5FF 34%,#9D4DFF 62%,#FF2DAA 88%,#fff 108%);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  filter:drop-shadow(0 0 22px rgba(0,140,255,.35));
+  animation:p3k-hero 9s ease-in-out infinite alternate}
+@keyframes p3k-hero{from{background-position:0% 50%}to{background-position:100% 50%}}
+h2{letter-spacing:.01em;text-shadow:0 0 18px rgba(0,245,255,.18)}
+
+/* Liquid-glass chrome */
+header,nav{backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5)}
+header{box-shadow:0 1px 0 rgba(0,245,255,.28),0 12px 40px rgba(0,0,0,.45)}
+footer{box-shadow:0 -1px 0 rgba(157,77,255,.35)}
+a{transition:color .22s ease,text-shadow .22s ease,transform .22s ease}
+a:hover{text-shadow:0 0 14px rgba(0,245,255,.65)}
+
+/* Glass cards / tiles / deals — hover lift + neon edge */
+.card,[class*="card"],[class*="tile"],[class*="deal"],[class*="offer"],[class*="program"],article{
+  transition:transform .32s cubic-bezier(.2,.8,.25,1),box-shadow .32s ease,border-color .32s ease}
+.card:hover,[class*="card"]:hover,[class*="tile"]:hover,[class*="deal"]:hover,
+[class*="offer"]:hover,[class*="program"]:hover,article:hover{
+  transform:translateY(-5px);
+  border-color:rgba(0,245,255,.55)!important;
+  box-shadow:0 18px 44px rgba(0,0,0,.55),0 0 0 1px rgba(0,245,255,.25),
+             0 0 34px rgba(0,140,255,.30),0 0 64px rgba(157,77,255,.18)}
+img{max-width:100%;height:auto}
+img:not([width="1"]){border-radius:14px;box-shadow:0 14px 38px rgba(0,0,0,.5)}
+
+/* Neon gradient CTAs with shine sweep */
+button,.btn,[class*="btn"],[class*="cta"]{
+  position:relative;overflow:hidden;
+  transition:transform .24s ease,box-shadow .24s ease,filter .24s ease}
+button:hover,.btn:hover,[class*="btn"]:hover,[class*="cta"]:hover{
+  transform:translateY(-2px);filter:brightness(1.1);
+  box-shadow:0 10px 30px rgba(0,140,255,.45),0 0 26px rgba(255,45,170,.35)}
+button:active,.btn:active,[class*="btn"]:active{transform:translateY(0) scale(.985)}
+.btn,[class*="btn-primary"],[class*="cta"]{background-image:var(--p3k-grad)!important;color:#fff!important;border:0!important}
+.btn::after,[class*="cta"]::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.38) 50%,transparent 68%);
+  transform:translateX(-130%);animation:p3k-shine 4.6s ease-in-out infinite}
+@keyframes p3k-shine{0%,55%{transform:translateX(-130%)}88%,100%{transform:translateX(130%)}}
+
+/* Glass inputs */
+input,select,textarea{background:rgba(10,15,34,.72)!important;backdrop-filter:blur(10px);
+  border:1px solid var(--p3k-line)!important;border-radius:12px!important;
+  transition:border-color .22s ease,box-shadow .22s ease}
+input:focus,select:focus,textarea:focus{border-color:var(--p3k-cyan)!important;
+  box-shadow:0 0 0 3px rgba(0,245,255,.22),0 0 22px rgba(0,140,255,.35);outline:none}
+
+/* Tables + tickers */
+tr{transition:background .2s ease}
+tbody tr:hover{background:rgba(0,140,255,.10)!important}
+[class*="ticker"],[class*="marquee"]{mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+
+/* Scroll reveal (class added by JS only — no-JS stays visible) */
+.p3k-reveal{opacity:0;transform:translateY(26px) scale(.992)}
+.p3k-reveal.p3k-in{opacity:1;transform:none;
+  transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.25,1)}
+
+@media (max-width:640px){
+  h1{filter:drop-shadow(0 0 14px rgba(0,140,255,.35))}
+  .card:hover,[class*="card"]:hover,article:hover{transform:translateY(-2px)}
+  #p3k-trails{opacity:.5}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;
+    transition-duration:.001s!important;scroll-behavior:auto!important}
+  .p3k-reveal{opacity:1;transform:none}
+  #p3k-trails{display:none}
+}

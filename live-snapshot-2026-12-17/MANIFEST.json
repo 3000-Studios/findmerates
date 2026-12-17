@@ -1,0 +1,294 @@
+{
+  "captured": "2026-12-17",
+  "source": "https://findmerates.com",
+  "note": "Live authoritative; Astro static build with /tools/. Repo React SPA on main must not be redeployed over this.",
+  "files": [
+    {
+      "url": "/",
+      "status": 200,
+      "bytes": 16886,
+      "sha256": "22170f7cfe48fa46422866ea7108c1eae46663859972ddef0244a717587280da",
+      "file": "index.html"
+    },
+    {
+      "url": "/_astro/index.DOzB2mYn.css",
+      "status": 200,
+      "bytes": 7521,
+      "sha256": "c5188535a8b47706d32e9419a087a12cf9e0d2f4eba1bafa96d5ca258cceb28a",
+      "file": "_astro/index.DOzB2mYn.css"
+    },
+    {
+      "url": "/_astro/index.astro_astro_type_script_index_0_lang.CukkW2lQ.js",
+      "status": 200,
+      "bytes": 486388,
+      "sha256": "dcc305f2bf0e9e82bdde7c8e1b6c8905525151a7be6692e36762b6fd46a84efc",
+      "file": "_astro/index.astro_astro_type_script_index_0_lang.CukkW2lQ.js"
+    },
+    {
+      "url": "/about/",
+      "status": 200,
+      "bytes": 9110,
+      "sha256": "37aae059743286917c8570d6a9620ba2dc12c86510658526e0e338ee00c7c05b",
+      "file": "about/index.html"
+    },
+    {
+      "url": "/ads.txt",
+      "status": 200,
+      "bytes": 58,
+      "sha256": "3bfca0443351aa00b58d1b7a243da3c91f6fccaa12d6bb1ce0aa78dc8c9c8425",
+      "file": "ads.txt"
+    },
+    {
+      "url": "/affiliate-disclosure/",
+      "status": 200,
+      "bytes": 8996,
+      "sha256": "d618994e511d78135d9136b37f54b3ce73d96cf644d09563ca8d5d5d0c1f3320",
+      "file": "affiliate-disclosure/index.html"
+    },
+    {
+      "url": "/brief/",
+      "status": 200,
+      "bytes": 10021,
+      "sha256": "c8724fc15a257c2a2d19380bf2785f54488ad245f88027016d6fa72232563082",
+      "file": "brief/index.html"
+    },
+    {
+      "url": "/calculators/",
+      "status": 200,
+      "bytes": 9785,
+      "sha256": "34744f4517435549629b7c3f6dcf23d42d18e0a522fbf85142cb787dfebb3a22",
+      "file": "calculators/index.html"
+    },
+    {
+      "url": "/calculators/affordability/",
+      "status": 200,
+      "bytes": 9142,
+      "sha256": "acfd9f19e3c1d0a151850c9aff04826ff563f7ff1a53c4172cfc79d057776450",
+      "file": "calculators/affordability/index.html"
+    },
+    {
+      "url": "/calculators/debt-payoff/",
+      "status": 200,
+      "bytes": 8987,
+      "sha256": "822d2d973f265f7eb4bdd5feefc4e17c4325be9f41cb5afec300dfa6f344f0a8",
+      "file": "calculators/debt-payoff/index.html"
+    },
+    {
+      "url": "/calculators/mortgage/",
+      "status": 200,
+      "bytes": 9085,
+      "sha256": "aa7851acfdc9abe05afe1ca08ca49fbb146d57ab7547a4dbb3b87b1a07d40780",
+      "file": "calculators/mortgage/index.html"
+    },
+    {
+      "url": "/calculators/refinance/",
+      "status": 200,
+      "bytes": 8912,
+      "sha256": "229229bb16da94508fbfd4798666e854e2fff141a97bc8985e2db12b11cb8f0a",
+      "file": "calculators/refinance/index.html"
+    },
+    {
+      "url": "/calculators/savings/",
+      "status": 200,
+      "bytes": 8997,
+      "sha256": "c4731dd30d123dfbdc26ddc4c63749024930e3ab7a7b368f1c4a77e567212ff7",
+      "file": "calculators/savings/index.html"
+    },
+    {
+      "url": "/contact/",
+      "status": 200,
+      "bytes": 8607,
+      "sha256": "ac6f12bead5e333566d214d1db304f630de21ea56017a42a20ae78ed89bc90bd",
+      "file": "contact/index.html"
+    },
+    {
+      "url": "/cookies/",
+      "status": 200,
+      "bytes": 9003,
+      "sha256": "bdb28201902fe93a1928f2af8720d97ee8bf017e42342d7ab9f7df87465395a1",
+      "file": "cookies/index.html"
+    },
+    {
+      "url": "/crypto/ai-tools/",
+      "status": 200,
+      "bytes": 13447,
+      "sha256": "600bb916c007f634bf8baa00a420e2f77af3531e3e74b6d458116b436c84947b",
+      "file": "crypto/ai-tools/index.html"
+    },
+    {
+      "url": "/disclaimer/",
+      "status": 200,
+      "bytes": 9180,
+      "sha256": "62506d0cc183692483e8294f49c26a81969841cec711a28351060a5c7523e8e8",
+      "file": "disclaimer/index.html"
+    },
+    {
+      "url": "/editorial-policy/",
+      "status": 200,
+      "bytes": 9180,
+      "sha256": "78f00a7edd192cfb06379f7f9c9a6b7b3185a6e4936fb29f8c33990eed47b95c",
+      "file": "editorial-policy/index.html"
+    },
+    {
+      "url": "/guides/",
+      "status": 200,
+      "bytes": 9064,
+      "sha256": "717135434724f3b8582c613381ebd52cf08e99b89a2b9016a11a826eef8e4986",
+      "file": "guides/index.html"
+    },
+    {
+      "url": "/guides/apy-vs-apr/",
+      "status": 200,
+      "bytes": 9962,
+      "sha256": "f9fa26f935cac04ca1c85588cef5090fb4a8b9c88e7142b9b9e9400e44110da9",
+      "file": "guides/apy-vs-apr/index.html"
+    },
+    {
+      "url": "/guides/cd-ladder-basics/",
+      "status": 200,
+      "bytes": 10111,
+      "sha256": "3ca52dfebdf242fa7b99fe29f2c9801e6102dd61338b9b93df613d086257d8e0",
+      "file": "guides/cd-ladder-basics/index.html"
+    },
+    {
+      "url": "/guides/how-mortgage-rates-are-set/",
+      "status": 200,
+      "bytes": 10750,
+      "sha256": "d682479ae387fdfa3429e4dbcd551ff4a84916dbe9b9552e714634f9d2ce29c7",
+      "file": "guides/how-mortgage-rates-are-set/index.html"
+    },
+    {
+      "url": "/guides/refinance-break-even/",
+      "status": 200,
+      "bytes": 9977,
+      "sha256": "13c678214d6521e4f36c14b5749a4d02af1efe4196c3bd3aa33c112e5f8a93ed",
+      "file": "guides/refinance-break-even/index.html"
+    },
+    {
+      "url": "/how-we-make-money/",
+      "status": 200,
+      "bytes": 8823,
+      "sha256": "7b26257067284b74d8c4fb15af5256378387b361b3f53393bc6dc29b2e3d1134",
+      "file": "how-we-make-money/index.html"
+    },
+    {
+      "url": "/methodology/",
+      "status": 200,
+      "bytes": 9904,
+      "sha256": "293230fb5e78a9a0320881cc1489ad4507f98a95082a85399799922e36a20620",
+      "file": "methodology/index.html"
+    },
+    {
+      "url": "/premium-3000.css",
+      "status": 200,
+      "bytes": 5879,
+      "sha256": "448611b66c7afef8ed7c4b54a4d5279b1209825b334a30d25cf357565d78527f",
+      "file": "premium-3000.css"
+    },
+    {
+      "url": "/premium-3000.js",
+      "status": 200,
+      "bytes": 4076,
+      "sha256": "3aff76386949d0ec0603a21ccdfbf089a8b264022b430d9fb8d6ca048f2916b3",
+      "file": "premium-3000.js"
+    },
+    {
+      "url": "/privacy/",
+      "status": 200,
+      "bytes": 10234,
+      "sha256": "1a0343063ce829776d1e68fbf8547fea5c8fd8da67b19020bab72a68ea06fc3a",
+      "file": "privacy/index.html"
+    },
+    {
+      "url": "/rates/",
+      "status": 200,
+      "bytes": 10720,
+      "sha256": "824fe465d7757dfaf5ff358be6f9323077435e40bc04ea1f85b2c7c13923d499",
+      "file": "rates/index.html"
+    },
+    {
+      "url": "/rates/money-rates/",
+      "status": 200,
+      "bytes": 9905,
+      "sha256": "273cd610b1a1d14a2cb5cb99bab8cbd175f365f88765e17432b81d2f9a5301c5",
+      "file": "rates/money-rates/index.html"
+    },
+    {
+      "url": "/rates/mortgage/",
+      "status": 200,
+      "bytes": 11768,
+      "sha256": "c64cc2569fc4d6bc5b191de32df430a6e2b2d0a301482974412f10fa5054e646",
+      "file": "rates/mortgage/index.html"
+    },
+    {
+      "url": "/rates/treasury/",
+      "status": 200,
+      "bytes": 10999,
+      "sha256": "fdb524e4030d45c81b6473b3b0914f97b56a4be10d99a2f0600746ada38503f4",
+      "file": "rates/treasury/index.html"
+    },
+    {
+      "url": "/robots.txt",
+      "status": 200,
+      "bytes": 69,
+      "sha256": "55c817dfef523a599f9ca7708b22acbf40e6be95cce5020f99b496951a72a72b",
+      "file": "robots.txt"
+    },
+    {
+      "url": "/sitemap.xml",
+      "status": 200,
+      "bytes": 2283,
+      "sha256": "a66d2377c74663b4d9b7f2f683b2fe207d2feb0bdb3023622f7cc53f17edbab1",
+      "file": "sitemap.xml"
+    },
+    {
+      "url": "/terms/",
+      "status": 200,
+      "bytes": 9553,
+      "sha256": "2ecee401d8f3e97bf902b06180a47eb97b13c21cdda28de2f8e20dd036a57af7",
+      "file": "terms/index.html"
+    },
+    {
+      "url": "/tools/",
+      "status": 200,
+      "bytes": 10221,
+      "sha256": "0a58cdad3054fed1aa61ffe99ebfd234452b61a704ffbf4bf769818fe2c3ade2",
+      "file": "tools/index.html"
+    },
+    {
+      "url": "/tools/crypto-dca-calculator/",
+      "status": 200,
+      "bytes": 15906,
+      "sha256": "972d78434bcf3a668c1de5744d9c348e10c9d5c1bd50f839851c16289c2e62c6",
+      "file": "tools/crypto-dca-calculator/index.html"
+    },
+    {
+      "url": "/tools/crypto-profit-calculator/",
+      "status": 200,
+      "bytes": 15091,
+      "sha256": "ef5b1a7f87e75af0935da83382716f637e014438a8fa486e68ac17b176ce3489",
+      "file": "tools/crypto-profit-calculator/index.html"
+    },
+    {
+      "url": "/tools/inflation-calculator/",
+      "status": 200,
+      "bytes": 15030,
+      "sha256": "c6b029fc6e9384611da3b25070bb704c98ee1a99c1fdfbf23e5cb16a23041d0f",
+      "file": "tools/inflation-calculator/index.html"
+    },
+    {
+      "url": "/tools/percentage-change-calculator/",
+      "status": 200,
+      "bytes": 14717,
+      "sha256": "a690939cdc6af7ddcd8ee39bf5fbab64991e99702d04cba45450bf98cc020eee",
+      "file": "tools/percentage-change-calculator/index.html"
+    },
+    {
+      "url": "/tools/roi-calculator/",
+      "status": 200,
+      "bytes": 15031,
+      "sha256": "2d1e659c77a25805cbb4f7c2eaf6e5beb8b12ce8103e5c2bab2879f90f563881",
+      "file": "tools/roi-calculator/index.html"
+    }
+  ]
+}
